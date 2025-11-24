@@ -1,0 +1,232 @@
+/* Tudo */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    background: #f0f2f5;
+    color: #333;
+}
+
+/* Cabeçalho */
+header {
+    background: #4a63e7;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 600;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Barra de navegação */
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    background: #ffffff;
+    padding: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,.1);
+}
+
+.nav-btn {
+    background: #4a63e7;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .2s;
+}
+
+.nav-btn:hover {
+    background: #384ed3;
+}
+
+/* Seções */
+.section {
+    display: none;
+    padding: 25px;
+    animation: fade .3s ease;
+}
+
+.section.active {
+    display: block;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Card do formulário */
+.form-card {
+    background: #f7f7fa;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    margin-bottom: 25px;
+}
+
+/* Inputs */
+input, select {
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid #b8b8c4;
+    margin-bottom: 15px;
+    font-size: 15px;
+    background: #ffffff;
+}
+
+input:focus, select:focus {
+    border-color: #4a63e7;
+    outline: none;
+}
+
+/* Botões */
+.btn-save {
+    background: #27ae60;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .2s;
+}
+
+.btn-save:hover {
+    background: #1e8e4e;
+}
+
+/* Tabelas */
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #f7f7fa;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,.1);
+}
+
+th {
+    background: #4a63e7;
+    color: white;
+    padding: 12px;
+    font-size: 15px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e1e1e8;
+}
+
+/* Botões da tabela */
+td button {
+    padding: 7px 14px;
+    border-radius: 6px;
+    border: none;
+    background: #d9534f;
+    color: white;
+    cursor: pointer;
+    transition: .2s;
+}
+
+td button:hover {
+    background: #b9413d;
+}
+
+/* Botões + e - */
+.qtd-btn {
+    padding: 5px 10px;
+    background: #4a63e7;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.qtd-btn:hover {
+    background: #3544c9;
+}
+
+/* Dashboard */
+.dashboard-cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #f7f7fa;
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card.large {
+    width: 100%;
+}
+
+#mapaEstoque div {
+    background: #eef1ff;
+    padding: 8px;
+    margin-top: 4px;
+    border-radius: 6px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+
+    header {
+        font-size: 22px;
+        padding: 18px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .nav-btn {
+        width: 100%;
+        padding: 14px;
+    }
+
+    .form-card {
+        padding: 15px;
+    }
+
+    input, select {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    td button, .qtd-btn {
+        font-size: 13px;
+        padding: 5px 8px;
+    }
+
+    .dashboard-cards {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
